@@ -73,7 +73,7 @@ window.addEventListener('blur', () => clearPortraitSpotlight());
 const roles = [
   'Full-Stack Engineer',
   'Venture Capital',
-  'Product Developer',
+  'Product Engineer',
   'Agentic AI',
   'Game Development',
   'Computer Vision',
